@@ -15,7 +15,6 @@ class Solution {
 
             n = n >>> 1;
         }
-
         return result;
     }
 }
