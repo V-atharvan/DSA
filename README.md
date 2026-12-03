@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/V-atharvan/DSA/tree/master/0007-reverse-integer) |
+| [0012-integer-to-roman](https://github.com/V-atharvan/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/V-atharvan/DSA/tree/master/0013-roman-to-integer) |
 | [0168-excel-sheet-column-title](https://github.com/V-atharvan/DSA/tree/master/0168-excel-sheet-column-title) |
 | [0231-power-of-two](https://github.com/V-atharvan/DSA/tree/master/0231-power-of-two) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/V-atharvan/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/V-atharvan/DSA/tree/master/0013-roman-to-integer) |
 | [0022-generate-parentheses](https://github.com/V-atharvan/DSA/tree/master/0022-generate-parentheses) |
 | [0058-length-of-last-word](https://github.com/V-atharvan/DSA/tree/master/0058-length-of-last-word) |
@@ -99,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/V-atharvan/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/V-atharvan/DSA/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/V-atharvan/DSA/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/V-atharvan/DSA/tree/master/0349-intersection-of-two-arrays) |
