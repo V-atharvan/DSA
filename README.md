@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/V-atharvan/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/V-atharvan/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0485-max-consecutive-ones](https://github.com/V-atharvan/DSA/tree/master/0485-max-consecutive-ones) |
+| [0561-array-partition](https://github.com/V-atharvan/DSA/tree/master/0561-array-partition) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/V-atharvan/DSA/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/V-atharvan/DSA/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Two Pointers
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/V-atharvan/DSA/tree/master/0169-majority-element) |
 | [0349-intersection-of-two-arrays](https://github.com/V-atharvan/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/V-atharvan/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0561-array-partition](https://github.com/V-atharvan/DSA/tree/master/0561-array-partition) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/V-atharvan/DSA/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Math
 |  |
@@ -169,4 +171,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/V-atharvan/DSA/tree/master/0104-maximum-depth-of-binary-tree) |
+## Greedy
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/V-atharvan/DSA/tree/master/0561-array-partition) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/V-atharvan/DSA/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
