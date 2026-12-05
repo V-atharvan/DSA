@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/V-atharvan/DSA/tree/master/0035-search-insert-position) |
+| [0069-sqrtx](https://github.com/V-atharvan/DSA/tree/master/0069-sqrtx) |
 | [0349-intersection-of-two-arrays](https://github.com/V-atharvan/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/V-atharvan/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/V-atharvan/DSA/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/V-atharvan/DSA/tree/master/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/V-atharvan/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/V-atharvan/DSA/tree/master/0013-roman-to-integer) |
+| [0069-sqrtx](https://github.com/V-atharvan/DSA/tree/master/0069-sqrtx) |
 | [0168-excel-sheet-column-title](https://github.com/V-atharvan/DSA/tree/master/0168-excel-sheet-column-title) |
 | [0231-power-of-two](https://github.com/V-atharvan/DSA/tree/master/0231-power-of-two) |
 ## Recursion
@@ -179,4 +181,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/V-atharvan/DSA/tree/master/0561-array-partition) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/V-atharvan/DSA/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
