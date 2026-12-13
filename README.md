@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/V-atharvan/DSA/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/V-atharvan/DSA/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/V-atharvan/DSA/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/V-atharvan/DSA/tree/master/0035-search-insert-position) |
@@ -23,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/V-atharvan/DSA/tree/master/0011-container-with-most-water) |
 | [0027-remove-element](https://github.com/V-atharvan/DSA/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/V-atharvan/DSA/tree/master/0075-sort-colors) |
 | [0345-reverse-vowels-of-a-string](https://github.com/V-atharvan/DSA/tree/master/0345-reverse-vowels-of-a-string) |
@@ -182,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/V-atharvan/DSA/tree/master/0011-container-with-most-water) |
 | [0561-array-partition](https://github.com/V-atharvan/DSA/tree/master/0561-array-partition) |
 ## Counting Sort
 |  |
