@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/V-atharvan/DSA/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/V-atharvan/DSA/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/V-atharvan/DSA/tree/master/0053-maximum-subarray) |
+| [0066-plus-one](https://github.com/V-atharvan/DSA/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/V-atharvan/DSA/tree/master/0075-sort-colors) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/V-atharvan/DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0136-single-number](https://github.com/V-atharvan/DSA/tree/master/0136-single-number) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/V-atharvan/DSA/tree/master/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/V-atharvan/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/V-atharvan/DSA/tree/master/0013-roman-to-integer) |
+| [0066-plus-one](https://github.com/V-atharvan/DSA/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/V-atharvan/DSA/tree/master/0069-sqrtx) |
 | [0168-excel-sheet-column-title](https://github.com/V-atharvan/DSA/tree/master/0168-excel-sheet-column-title) |
 | [0231-power-of-two](https://github.com/V-atharvan/DSA/tree/master/0231-power-of-two) |
