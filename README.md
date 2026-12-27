@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/V-atharvan/DSA/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/V-atharvan/DSA/tree/master/0258-add-digits) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/V-atharvan/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [3894-traffic-signal-color](https://github.com/V-atharvan/DSA/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/V-atharvan/DSA/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/V-atharvan/DSA/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3794-reverse-string-prefix](https://github.com/V-atharvan/DSA/tree/master/3794-reverse-string-prefix) |
+| [3894-traffic-signal-color](https://github.com/V-atharvan/DSA/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
@@ -236,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/V-atharvan/DSA/tree/master/0258-add-digits) |
 | [3842-toggle-light-bulbs](https://github.com/V-atharvan/DSA/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/V-atharvan/DSA/tree/master/3894-traffic-signal-color) |
 ## Number Theory
 |  |
 | ------- |
