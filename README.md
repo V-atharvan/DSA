@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/V-atharvan/DSA/tree/master/0561-array-partition) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/V-atharvan/DSA/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/V-atharvan/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/V-atharvan/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/V-atharvan/DSA/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/V-atharvan/DSA/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3842-toggle-light-bulbs](https://github.com/V-atharvan/DSA/tree/master/3842-toggle-light-bulbs) |
@@ -114,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0771-jewels-and-stones](https://github.com/V-atharvan/DSA/tree/master/0771-jewels-and-stones) |
 | [1021-remove-outermost-parentheses](https://github.com/V-atharvan/DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/V-atharvan/DSA/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/V-atharvan/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/V-atharvan/DSA/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3794-reverse-string-prefix](https://github.com/V-atharvan/DSA/tree/master/3794-reverse-string-prefix) |
 | [3894-traffic-signal-color](https://github.com/V-atharvan/DSA/tree/master/3894-traffic-signal-color) |
@@ -136,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/V-atharvan/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/V-atharvan/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0771-jewels-and-stones](https://github.com/V-atharvan/DSA/tree/master/0771-jewels-and-stones) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/V-atharvan/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/V-atharvan/DSA/tree/master/3737-count-subarrays-with-majority-element-i) |
 | [3842-toggle-light-bulbs](https://github.com/V-atharvan/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Backtracking
@@ -151,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/V-atharvan/DSA/tree/master/0169-majority-element) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/V-atharvan/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3737-count-subarrays-with-majority-element-i](https://github.com/V-atharvan/DSA/tree/master/3737-count-subarrays-with-majority-element-i) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
